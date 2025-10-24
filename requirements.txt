@@ -1,0 +1,6 @@
+
+pandas
+scikit-learn
+joblib
+Flask # Include Flask if you are using the Flask app structure
+# gradio # Uncomment this line if you are using Gradio in your Space
